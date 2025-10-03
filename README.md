@@ -36,7 +36,7 @@ Incluye **caché en memoria** para el índice y optimizaciones mínimas en BD.
    ```bash
    cd backend
    cp .env.example .env
-   # Ajusta DB_HOST, DB_USER, DB_PASS, DB_NAME y PORT si lo necesitas
+   # Ajustar datos DB_HOST, DB_USER, DB_PASS, DB_NAME y PORT 
    ```
 2. Instala dependencias:
    ```bash
@@ -144,5 +144,3 @@ VITE_API_URL=http://localhost:3000
   El requerimiento obligaba **TypeORM**; por eso no se eligió Prisma. Con Prisma habría sido similar (schema + migraciones), pero se respeta el stack exigido.
 
 ---
-
-
