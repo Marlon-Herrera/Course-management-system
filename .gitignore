@@ -1,0 +1,65 @@
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+Icon?
+*.iml
+.idea/
+.vscode/
+
+# --- Logs ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.pid
+*.pid.lock
+
+# --- Env files ---
+.env
+.env.*.local
+backend/.env
+frontend/.env
+
+# --- Node / Build / Coverage ---
+node_modules/
+dist/
+build/
+coverage/
+.nyc_output/
+.cache/
+.tmp/
+.temp/
+.eslintcache
+*.tsbuildinfo
+
+# --- Vite / Bundlers / Misc cache ---
+.vite/
+.vite-deps/
+frontend/.vite/
+.parcel-cache/
+.babel-cache/
+
+# --- Framework ---
+.next/
+.nuxt/
+storybook-static/
+
+# --- Backend  ---
+backend/node_modules/
+backend/dist/
+backend/coverage/
+backend/*.log
+backend/*.db
+backend/*.sqlite
+
+# --- Frontend ---
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# --- Docker ---
+.docker/
+docker-compose.override.yml
+*.local
